@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HDwall</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#111;
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:20px;
+    font-size:28px;
+    background:#1e1e1e;
+    letter-spacing:2px;
+}
+
+.categories{
+    text-align:center;
+    padding:10px;
+}
+
+.categories button{
+    margin:5px;
+    padding:8px 15px;
+    border:none;
+    border-radius:20px;
+    background:#333;
+    color:white;
+    cursor:pointer;
+}
+
+.categories button:hover{
+    background:#1DB954;
+}
+
+.container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap:15px;
+    padding:20px;
+}
+
+.wallpaper{
+    background:#1a1a1a;
+    border-radius:12px;
+    overflow:hidden;
+    text-align:center;
+    transition:0.3s;
+}
+
+.wallpaper:hover{
+    transform:scale(1.05);
+}
+
+.wallpaper img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.download-btn{
+    width:90%;
+    margin:10px;
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    background:#1DB954;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>📱 HD Android Wallpapers</header>
+
+<div class="categories">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('anime')">Anime</button>
+    <button onclick="filterSelection('nature')">Nature</button>
+    <button onclick="filterSelection('cartoon')">Cartoon</button>
+    <button onclick="filterSelection('divinity')">Divinity</button>
+    <button onclick="filterSelection('aesthetic')">Aesthetic</button>
+</div>
+
+<div class="container">
+
+<!-- Anime -->
+<div class="wallpaper anime">
+    <img src="C:\Users\swayam prakash.g\Downloads\Satoru Gojo 🤌🏻.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\Satoru Gojo 🤌🏻.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper anime">
+    <img src="C:\Users\swayam prakash.g\Downloads\Alone Sad Dark HD Wallpaper.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\Alone Sad Dark HD Wallpaper.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper anime">
+    <img src="C:\Users\swayam prakash.g\Downloads\咒術回戰.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\咒術回戰.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+
+<!-- Nature -->
+<div class="wallpaper nature">
+    <img src="C:\Users\swayam prakash.g\Downloads\pexels-caleb-falkenhagen-216813613-32447800.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\pexels-caleb-falkenhagen-216813613-32447800.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper nature">
+    <img src="C:\Users\swayam prakash.g\Downloads\pexels-caleb-falkenhagen-216813613-33450921.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\pexels-caleb-falkenhagen-216813613-33450921.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper nature">
+    <img src="C:\Users\swayam prakash.g\Downloads\pexels-caleb-falkenhagen-216813613-32447796.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\pexels-caleb-falkenhagen-216813613-32447796.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+
+
+
+<!-- Cartoon -->
+<div class="wallpaper cartoon">
+    <img src="C:\Users\swayam prakash.g\Downloads\ca1.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\ca1.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper cartoon">
+    <img src="C:\Users\swayam prakash.g\Downloads\ca2.webp">
+    <a href="C:\Users\swayam prakash.g\Downloads\ca2.webp"download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper cartoon">
+    <img src="C:\Users\swayam prakash.g\Downloads\ca3.webp">
+    <a href="C:\Users\swayam prakash.g\Downloads\ca3.webp" download><button class="download-btn">Download HD</button></a>
+</div>
+
+
+
+<!-- Divinity -->
+<div class="wallpaper divinity">
+    <img src="C:\Users\swayam prakash.g\Downloads\divine1.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\divine1.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper divinity">
+    <img src="C:\Users\swayam prakash.g\Downloads\divine2.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\divine2.jpg" download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper divinity">
+    <img src="C:\Users\swayam prakash.g\Downloads\divine3.jpg">
+    <a href="C:\Users\swayam prakash.g\Downloads\divine3.jpg"download><button class="download-btn">Download HD</button></a>
+</div>
+
+<!-- Aesthetic -->
+<div class="wallpaper aesthetic">
+    <img src="C:\Users\swayam prakash.g\Downloads\aes1.webp">
+    <a href="C:\Users\swayam prakash.g\Downloads\aes1.webp"download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper aesthetic">
+    <img src="C:\Users\swayam prakash.g\Downloads\aes2.webp">
+    <a href="C:\Users\swayam prakash.g\Downloads\aes2.webp"download><button class="download-btn">Download HD</button></a>
+</div>
+<div class="wallpaper aesthetic">
+    <img src="C:\Users\swayam prakash.g\Downloads\aers3.webp">
+    <a href="C:\Users\swayam prakash.g\Downloads\aers3.webp" download><button class="download-btn">Download HD</button></a>
+</div>
+
+
+<script>
+function filterSelection(category){
+    let wallpapers = document.getElementsByClassName("wallpaper");
+    for(let i=0;i<wallpapers.length;i++){
+        if(category=="all"){
+            wallpapers[i].style.display="block";
+        }
+        else{
+            wallpapers[i].style.display = wallpapers[i].classList.contains(category) ? "block" : "none";
+        }
+    }
+}
+</script>
+
+</body>
+</html>
